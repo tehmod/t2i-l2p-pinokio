@@ -1,0 +1,12 @@
+{
+  "links": [{
+    "title": "Project",
+    "value": "https://github.com/TencentYoutuResearch/T2I-L2P"
+  }, {
+    "title": "Model",
+    "value": "https://huggingface.co/zhen-nan/L2P"
+  }, {
+    "title": "Base model",
+    "value": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+  }]
+}
